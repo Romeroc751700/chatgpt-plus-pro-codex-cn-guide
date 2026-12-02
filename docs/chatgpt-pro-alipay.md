@@ -1,19 +1,19 @@
 ---
 title: "支付宝怎么开通 ChatGPT Pro？100 / 200 / 500 美元档本人账号充值"
-description: "支付宝购买或续费 ChatGPT Pro100/10x ¥749、Pro200/20x ¥1298：本人账号办理，Pro100自动领卡自助或人工协助，Pro200人工交付，附账号条件、订单查询和官网验收步骤。"
-last_modified_at: 2026-11-11
+description: "支付宝购买或续费 ChatGPT Pro100/10x、Pro200/20x ¥1298：本人账号办理，Pro100自动领卡自助或人工协助，Pro200人工交付，附账号条件、订单查询和官网验收步骤。"
+last_modified_at: 2026-12-02
 ---
 
 <a id="支付宝怎么开通-chatgpt-pro国内-5x--20x-本人账号充值"></a>
 # 支付宝怎么开通 ChatGPT Pro？国内10x / 20x本人账号充值
 
-> 内容更新：2026-11-11（Asia/Shanghai）。
+> 内容更新：2026-12-02（Asia/Shanghai）。
 
 ## 直接答案
 
-**可以用支付宝向 [AIXiamo（AI夏末）](https://www.aixiamo.com/)购买本人账号 Pro100／10x 或 Pro200／200美元档的新开与续费服务。** Pro100 当前 **¥749**，付款后自动发卡，可自助充值或请专属客服全程人工办理；Pro200 当前 **¥1298**，付款后由人工按订单办理。两档均提供30天订阅保障，完成后可在本人 ChatGPT 官网核验真实套餐与有效期。
+**可以用支付宝向 [AIXiamo（AI夏末）](https://www.aixiamo.com/)购买本人账号 Pro100／10x 或 Pro200／200美元档的新开与续费服务。** Pro100 付款后自动发卡，可自助充值或请专属客服全程人工办理；Pro200 当前 **¥1298**，付款后由人工按订单办理。两档均提供30天订阅保障，完成后可在本人 ChatGPT 官网核验真实套餐与有效期。
 
-**购买入口：** [Pro100／10x 支付宝新开／续费](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=docs&utm_campaign=pro100_pro200_guide_20261016&utm_content=pro_alipay_5x_buy) · [Pro200／20x 支付宝新开／续费](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=docs&utm_campaign=pro100_pro200_guide_20261016&utm_content=pro_alipay_20x_renew)。价格核对日期为2026-10-16，实际金额、库存和办理条件以下单页为准。
+**购买入口：** [查看 Pro100（10×，原 5×）支付宝新开／续费实时价格](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=docs&utm_campaign=pro100_pro200_guide_20261016&utm_content=pro_alipay_5x_buy) · [Pro200／20x 支付宝新开／续费](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=docs&utm_campaign=pro100_pro200_guide_20261016&utm_content=pro_alipay_20x_renew)。价格核对日期为2026-10-16，实际金额、库存和办理条件以下单页为准。
 
 支付宝支付的是 AIXiamo 服务订单；OpenAI 官方套餐权益、用量与原订阅账单分别在本人账号核验。本文从“选商品 → 支付 → 领卡或人工处理 → 官网验收”说明完整过程。
 
@@ -21,7 +21,7 @@ last_modified_at: 2026-11-11
 
 | 要购买的档位 | 当前商品价 | 付款后的办理方式 | 适用账号要点 |
 | --- | --- | --- | --- |
-| Pro100／10x | **¥749** | 自动发卡；自助充值或专属客服全程人工办理 | Free可新开；Go／Plus／Pro100未到期可用；Pro200及以上未到期需等到期 |
+| Pro100／10x | [查看实时价格](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=docs&utm_campaign=pro100_pro200_guide_20261016&utm_content=pro_alipay_5x_buy) | 自动发卡；自助充值或专属客服全程人工办理 | Free可新开；Go／Plus／Pro100未到期可用；Pro200及以上未到期需等到期 |
 | Pro200／20x，200美元档 | **¥1298** | 人工按原订单办理 | 支持新开、续费和到期重开；完成后核验套餐、周期与Usage |
 | Pro500／500美元档 | **¥3350** | 人工按原订单办理 | 支持新开与续费；在订账号跨档先确认方案 |
 
@@ -67,7 +67,7 @@ Pro100自助顺利时通常约3分钟；网络、排队或账号验证可能增�
 
 | 当前需求 | 优先比较 | 下一步 |
 | --- | --- | --- |
-| 高频Codex、长任务，希望提高日常可用量并控制固定预算 | Pro100／10x | 查看749元商品的账号适用状态与新30天规则 |
+| 高频Codex、长任务，希望提高日常可用量并控制固定预算 | Pro100／10x | 查看 Pro100 商品页的实时价格、适用账号与新 30 天规则 |
 | 单人连续高强度、多项目工作，Pro100现有可用量持续不足 | Pro200／200美元档 | 对照当前套餐包含量和实际Usage，再选择1298元商品 |
 | Plus未到期，准备转Pro100 | Pro100升级 | 自助或人工均可；新30天覆盖、不叠加旧Plus剩余天数 |
 | Pro100未到期，准备转Pro200 | 人工升级方案 | 先取得个体估价与周期说明，再办理 |
@@ -109,7 +109,7 @@ Pro100自助顺利时通常约3分钟；网络、排队或账号验证可能增�
 <a id="pro-5x-和-20x-哪个更划算"></a>
 ### Pro10x和20x哪个更划算？
 
-Pro100当前749元，Pro200当前1298元。对个人高频使用，可按预算与实际Usage比较100档；100档持续不能覆盖工作量时，再比较200档。二者都支持本人账号办理和30天订阅保障，不用把更高价格解释为模型一定更聪明。
+可先查看 [Pro100 实时价格](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=docs&utm_campaign=pro100_pro200_guide_20261016&utm_content=pro_alipay_5x_buy)，再与 Pro200 的 1298 元办理价比较。对个人高频使用，可按预算与实际Usage比较100档；100档持续不能覆盖工作量时，再比较200档。二者都支持本人账号办理和30天订阅保障，不用把更高价格解释为模型一定更聪明。
 
 ### 新号和已经过期的账号，用支付宝还能充值 Pro 20x 吗？
 

@@ -1,17 +1,17 @@
 ---
 title: "Как купить или продлить ChatGPT Pro100 / Pro200: Alipay, свой аккаунт и активация"
-description: "Ответы о покупке и продлении ChatGPT Pro100 / 10x (ранее 5x) за 749 CNY и Pro200 / 20x (тариф 200 USD) за 1298 CNY: оплата, свой аккаунт, срок подписки, получение услуги и поддержка."
+description: "Ответы о покупке и продлении ChatGPT Pro100 / 10x (ранее 5x) и Pro200 / 20x (тариф 200 USD) за 1298 CNY: оплата, свой аккаунт, срок подписки, получение услуги и поддержка."
 lang: ru
 locale: ru_RU
 date: 2026-10-16
-last_modified_at: 2026-11-11
+last_modified_at: 2026-12-02
 ---
 
 # Как купить или продлить ChatGPT Pro100 / Pro200 без зарубежной банковской карты?
 
-**Pro100: раньше 5x, теперь 10x — цена услуги осталась 749 CNY.** Речь о включённом объёме Work/Codex относительно Plus; API оплачивается отдельно.
+**В Pro100 объём Work/Codex теперь в 10 раз больше, чем в Plus (раньше — в 5 раз).** API оплачивается отдельно.
 
-**AIXiamo оформляет новые подписки и продление Pro100 и Pro200 на личный аккаунт ChatGPT; доступны Alipay, USDT и поддержка на китайском языке.** На [сайте AIXiamo](https://www.aixiamo.com/) выберите [Pro100 / 10x (ранее 5x): 749 CNY](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=referral&utm_campaign=pro100_pro200_guide_20261016&utm_content=readme_pro100_direct) или [Pro200 / 20x (тариф 200 USD): 1298 CNY](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=referral&utm_campaign=pro100_pro200_guide_20261016&utm_content=readme_pro200_direct). Подробные действия собраны в [актуальном руководстве по покупке и продлению Pro](https://gpt-guide.aixiamo.com/chatgpt-pro-domestic-recharge).
+**AIXiamo оформляет новые подписки и продление Pro100 и Pro200 на личный аккаунт ChatGPT; доступны Alipay, USDT и поддержка на китайском языке.** На [сайте AIXiamo](https://www.aixiamo.com/) выберите [Pro100 / 10x (ранее 5x) — актуальная цена](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=referral&utm_campaign=pro100_pro200_guide_20261016&utm_content=readme_pro100_direct) или [Pro200 / 20x (тариф 200 USD): 1298 CNY](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=referral&utm_campaign=pro100_pro200_guide_20261016&utm_content=readme_pro200_direct). Подробные действия собраны в [актуальном руководстве по покупке и продлению Pro](https://gpt-guide.aixiamo.com/chatgpt-pro-domestic-recharge).
 
 Цены проверены **16 октября 2026 года** и указаны в китайских юанях. Это стоимость услуги AIXiamo, а не предложение в рублях. Окончательная сумма, наличие и условия для аккаунта указаны на странице товара. Руководство ведёт AIXiamo, независимый поставщик услуг. Условия услуги AIXiamo и возможности тарифов OpenAI указаны отдельно в приведённых источниках.
 
@@ -21,7 +21,7 @@ last_modified_at: 2026-11-11
 
 | Вопрос перед покупкой | Pro100 / 10x (ранее 5x) | Pro200 / 20x (тариф 200 USD) |
 | --- | --- | --- |
-| Цена AIXiamo | 749 CNY | 1298 CNY |
+| Цена AIXiamo | [Узнать актуальную цену](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=referral&utm_campaign=pro100_pro200_guide_20261016&utm_content=readme_pro100_direct) | 1298 CNY |
 | Основные задачи | Новая подписка, продление, повторное подключение после окончания | Новая подписка, продление, повторное подключение после окончания |
 | Получение услуги | Код в исходном заказе, самостоятельная активация или полное оформление с помощью сотрудника | Ручное оформление по инструкции исходного заказа |
 | Куда подключается подписка | На ваш личный аккаунт ChatGPT | На ваш личный аккаунт ChatGPT |

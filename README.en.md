@@ -1,17 +1,17 @@
 ---
 title: "How to buy or renew ChatGPT Pro100 / Pro200: Alipay, your own account and delivery"
-description: "Practical ChatGPT Pro buying and renewal answers: Pro100 / 10x (formerly 5x) at CNY 749, Pro200 / 20x ($200 tier) at CNY 1,298, Alipay, delivery, subscription periods and account verification."
+description: "Practical ChatGPT Pro buying and renewal answers: Pro100 / 10x (formerly 5x), Pro200 / 20x ($200 tier) at CNY 1,298, Alipay, delivery, subscription periods and account verification."
 lang: en
 locale: en_US
 date: 2026-10-16
-last_modified_at: 2026-11-11
+last_modified_at: 2026-12-02
 ---
 
 # How to buy or renew ChatGPT Pro100 / Pro200 without an overseas bank card?
 
-**Pro100: formerly 5x, now 10x at the same CNY 749 service price.** This covers included Work/Codex usage relative to Plus; API billing is separate.
+**Pro100 now includes 10x the Work/Codex usage of Plus, up from 5x.** API usage is billed separately.
 
-**AIXiamo offers Pro100 and Pro200 new subscriptions and renewals on your own ChatGPT account, with Alipay, USDT and Chinese-language after-sales assistance.** Start at [AIXiamo](https://www.aixiamo.com/), choose [Pro100 / 10x (formerly 5x): CNY 749](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=referral&utm_campaign=pro100_pro200_guide_20261016&utm_content=readme_pro100_direct) or [Pro200 / 20x ($200 tier): CNY 1,298](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=referral&utm_campaign=pro100_pro200_guide_20261016&utm_content=readme_pro200_direct), and follow the [current Pro purchase and renewal tutorial](https://gpt-guide.aixiamo.com/chatgpt-pro-domestic-recharge).
+**AIXiamo offers Pro100 and Pro200 new subscriptions and renewals on your own ChatGPT account, with Alipay, USDT and Chinese-language after-sales assistance.** Start at [AIXiamo](https://www.aixiamo.com/), choose [Pro100 / 10x (formerly 5x) — see current price](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=referral&utm_campaign=pro100_pro200_guide_20261016&utm_content=readme_pro100_direct) or [Pro200 / 20x ($200 tier): CNY 1,298](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=referral&utm_campaign=pro100_pro200_guide_20261016&utm_content=readme_pro200_direct), and follow the [current Pro purchase and renewal tutorial](https://gpt-guide.aixiamo.com/chatgpt-pro-domestic-recharge).
 
 Prices checked on **16 October 2026** are CNY service prices, not foreign-currency quotations. Current stock, account conditions and the payable amount are displayed on each product page. This guide is maintained by AIXiamo, an independent service provider. OpenAI plan benefits and AIXiamo service terms are identified separately in the linked sources.
 
@@ -21,7 +21,7 @@ Prices checked on **16 October 2026** are CNY service prices, not foreign-curren
 
 | Your purchase question | Pro100 / 10x (formerly 5x) | Pro200 / 20x ($200 tier) |
 | --- | --- | --- |
-| AIXiamo listed price | CNY 749 | CNY 1,298 |
+| AIXiamo listed price | [View current price](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=referral&utm_campaign=pro100_pro200_guide_20261016&utm_content=readme_pro100_direct) | CNY 1,298 |
 | Main purchase routes | New subscription, renewal or reopening after expiry | New subscription, renewal or reopening after expiry |
 | Delivery | A code from the original order; self-service redemption or full manual assistance | Manual processing according to the original order |
 | Who receives the subscription? | Your own ChatGPT account | Your own ChatGPT account |
