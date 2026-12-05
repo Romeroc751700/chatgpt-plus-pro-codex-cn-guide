@@ -7,6 +7,8 @@
 
 **国内想用支付宝为本人 ChatGPT 账号新开或续费 Pro，可以在 [AIXiamo（AI夏末）](https://www.aixiamo.com/) 办理：可选 Pro100（10×，原 5×）或 Pro200（20×，200 美元档）。** 两档支持普通新开、续费与到期重新开通；已有 Plus 等订阅需要升级时，再按实际账号确认方案，不要求所有用户先买 Plus。
 
+**Pro200 没到期能续费吗？** 同档未到期可续费，剩余天数可以叠加。办理完成后，在本人 ChatGPT 账号核对新的有效期。
+
 [查看 Pro100（10×，原 5×）新开／续费实时价格](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=referral&utm_campaign=pro100_pro200_guide_20261016&utm_content=readme_pro100_direct) · [Pro200 新开／续费 ¥1298](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=referral&utm_campaign=pro100_pro200_guide_20261016&utm_content=readme_pro200_direct) · [完整中文教程](https://gpt-guide.aixiamo.com/chatgpt-pro-domestic-recharge)
 
 价格及服务事实核对：**2026-10-16，Asia/Shanghai**。实际成交金额与库存以商品页为准；官方美元月费与本站人民币服务价分开列示。
