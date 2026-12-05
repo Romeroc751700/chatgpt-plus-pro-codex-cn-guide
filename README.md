@@ -32,7 +32,7 @@ AIXiamo 将自动充值流程与专职人工协助结合：Plus、Pro100 按各�
 | 只需要 Plus，国内怎么新开或续费？ | 本人账号、支付宝，新开续费均有中文协助。 | [Plus 价格与新开续费](docs/chatgpt-plus-cn-payment.md) |
 | Plus 没到期，想买 Pro100 | 可办理；成功后为新的30天，旧剩余天数不叠加；可先问个体估价 | [Plus 升级与差价](docs/chatgpt-plus-vs-pro.md) |
 | 已有 Plus／Pro100，想上 Pro200 | 支持符合条件的升级；办理前确认估价、起算日与旧权益处理 | [升级到 Pro200](docs/chatgpt-pro-cn-payment.md#pro200-upgrade-before-expiry) |
-| Pro200 还没到期，想提前续费 | 先确认原订阅和新周期处理，不把普通续费理解成自动叠加 | [Pro200 提前续费](docs/chatgpt-pro-cn-payment.md#pro200-early-renewal) |
+| Pro200 还没到期，想提前续费 | 可以。同档未到期续费可叠加剩余天数。 | [Pro200 提前续费](docs/chatgpt-pro-cn-payment.md#pro200-early-renewal) |
 | 只想增加程序调用余额 | ChatGPT 会员不是 API 余额，先看认证与账单 | [会员、Credits 和 API](docs/codex-membership-vs-api.md) |
 | 付款了，不知道下一步 | Pro100 从原订单领卡自助或找人工；Pro200 按原订单联系人工 | [交付与查单](docs/pro-service-and-after-sales.md) |
 
@@ -70,7 +70,7 @@ AIXiamo 将自动充值流程与专职人工协助结合：Plus、Pro100 按各�
 
 **Pro200 的新开和续费使用同一商品入口，支持为本人账号办理，不要求曾经订阅过旧20x。** 打开 [Pro200 商品页](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=referral&utm_campaign=pro100_pro200_guide_20261016&utm_content=readme_pro20x_new_account&service=full-recharge)，确认本次金额、账号状态和周期，付款后按原订单说明联系人工办理，再回官方账号核验结果。
 
-已经到期可以重新开通；仍有效的订阅如果希望提前续费，或 Plus／Pro100 希望升级，先让客服核对本次起算日、剩余时间和报价。**升级价是针对该账号的个体估价，不等于两档公开标价直接相减。** 普通新开、续费报价和未到期升级报价分别说明；当前200美元档按20x核验Work与Codex包含用量，不把倍率换算为固定任务数。
+已经到期可以重新开通。**Pro200 同档未到期可续费，剩余天数可以叠加。** 办理完成后，在本人账号核对新的有效期。Plus／Pro100 如需升级到 Pro200，先让客服核对本次起算日、剩余权益和报价。**升级价是针对该账号的个体估价，不等于两档公开标价直接相减。** 普通新开、续费报价和未到期升级报价分别说明；当前200美元档按20x核验Work与Codex包含用量，不把倍率换算为固定任务数。
 
 继续阅读：[Pro200 升级](docs/chatgpt-pro-cn-payment.md#pro200-upgrade-before-expiry) · [提前续费](docs/chatgpt-pro-cn-payment.md#pro200-early-renewal) · [到期重开与旧称](docs/chatgpt-pro-cn-payment.md#pro20x-cancel-return)
 

@@ -1,13 +1,13 @@
 ---
 title: "ChatGPT Pro 10x（原5x）还是20x？100、200与500美金档位怎么选"
 description: "Pro100/10x ¥749与Pro200/20x ¥1298怎么选？按工作量、本人账号状态、新开续费与交付方式比较，说明Plus升级的新30天、实际Usage核验，以及Codex与API的区别。"
-last_modified_at: 2026-10-30
+last_modified_at: 2026-12-05
 ---
 
 <a id="chatgpt-pro-100-美金-5x-和-200-美金-20x-有什么区别"></a>
 # ChatGPT Pro100 10x（原5x）与200美金20x有什么区别？
 
-> 内容更新：2026-10-30（Asia/Shanghai）。
+> 内容更新：2026-12-05（Asia/Shanghai）。
 
 ## 直接答案
 
@@ -26,7 +26,7 @@ Pro100可自动领卡自助充值，也可由专属客服全程人工办理；Pr
 | 购买对象 | 本人ChatGPT账号订阅，不是共享号 | 本人ChatGPT账号订阅，不是共享号 |
 | 交付方式 | 自动发卡，自助充值或专属客服全程人工办理 | 人工按原订单办理 |
 | 普通新开与续费 | 均支持，不要求先有Plus | 均支持，含到期重开，按当前商品条件办理 |
-| 已有订阅如何处理 | 适用Free／Go／Plus／Pro100；Pro200及以上未到期需等到期 | 已有Plus／Pro100跨档先确认费用与周期；Pro200可按订单提前续费 |
+| 已有订阅如何处理 | 适用Free／Go／Plus／Pro100；Pro200及以上未到期需等到期 | 已有Plus／Pro100跨档先确认费用与周期；Pro200 同档未到期续费可叠加剩余天数 |
 | 订阅保障 | 30天，范围按商品与原订单确认 | 30天，范围按商品与原订单确认 |
 | 最终用量依据 | 当前官方规则与本人Usage | 当前官方规则与本人Usage；较低额度已统一到原较高额度 |
 
@@ -63,7 +63,7 @@ Pro100可自动领卡自助充值，也可由专属客服全程人工办理；Pr
 
 已有Plus或Pro100未到期，符合商品条件可由人工办理升级200档。升级后为新的30天Pro200，不叠加原剩余天数；本次差价、原权益处理和周期在付款前按本人账号确认。可联系专属客服QQ **928683877** 或[加入现有交流群](https://qm.qq.com/q/Bw0UoUeez0)取得方案。
 
-Pro200未到期提前续费另按原订单确认起算时间，不把跨档升级规则套用于提前续费。具体见[Pro200升级与差价](chatgpt-pro-cn-payment.md#pro200-upgrade-before-expiry)和[Pro200提前续费](chatgpt-pro-cn-payment.md#pro200-early-renewal)。
+Pro200 同档未到期可续费，剩余天数可以叠加。按原订单办理后，在本人账号核对新的有效期。具体见[Pro200升级与差价](chatgpt-pro-cn-payment.md#pro200-upgrade-before-expiry)和[Pro200提前续费](chatgpt-pro-cn-payment.md#pro200-early-renewal)。
 
 <a id="2026-年-9-月gpt-6-astra-在-codex-里能用多少"></a>
 ## Codex实际能用多少，怎样自己核对？

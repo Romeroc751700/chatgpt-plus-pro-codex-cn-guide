@@ -32,7 +32,10 @@
     </nav>
   </header>
   <main id="content" class="markdown-body">
-    {% if page.url == '/' %}{{ content | replace_first: '</h1>', '</h1><p>内容更新：2026-11-22（Asia/Shanghai）。</p>' }}{% else %}{{ content }}{% endif %}
+    {% if page.url == '/' %}
+      {% capture updated_heading %}</h1><p>内容更新：{{ page.last_modified_at | date: '%Y-%m-%d' }}（Asia/Shanghai）。</p>{% endcapture %}
+      {{ content | replace_first: '</h1>', updated_heading }}
+    {% else %}{{ content }}{% endif %}
   </main>
   <footer class="site-footer">
     <a href="https://www.aixiamo.com/">AIXiamo</a>
