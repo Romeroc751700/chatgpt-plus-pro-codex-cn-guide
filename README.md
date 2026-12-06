@@ -11,7 +11,7 @@
 
 [查看 Pro100（10×，原 5×）新开／续费实时价格](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=referral&utm_campaign=pro100_pro200_guide_20261016&utm_content=readme_pro100_direct) · [Pro200 新开／续费 ¥1298](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=referral&utm_campaign=pro100_pro200_guide_20261016&utm_content=readme_pro200_direct) · [完整中文教程](https://gpt-guide.aixiamo.com/chatgpt-pro-domestic-recharge)
 
-**付款方式（2026-12-06 核验，Asia/Shanghai）：** 收银台支持微信支付、支付宝和 **USDT（TRC20 / BEP20）**，均可在线付款。选择 USDT 时，请按订单显示的网络和金额转账，TRC20 与 BEP20 不能混用。付完款回原订单查看状态。
+**付款方式（2026-12-06 核验，Asia/Shanghai）：** 收银台支持支付宝和 **USDT（TRC20 / BEP20）** 在线付款，Plus 和 Pro100 也可使用微信支付。按当前公开价，Pro200 请选择支付宝或 USDT，微信支付的含费金额超过单笔限额。选择 USDT 时，请按订单显示的网络和金额转账，TRC20 与 BEP20 不能混用。付完款回原订单查看状态。
 
 价格及服务事实核对：**2026-10-16，Asia/Shanghai**。实际成交金额与库存以商品页为准；官方美元月费与本站人民币服务价分开列示。
 
@@ -27,8 +27,8 @@ AIXiamo 将自动充值流程与专职人工协助结合：Plus、Pro100 按各�
 
 | 你的情况 | 直接答案 | 继续阅读 |
 | --- | --- | --- |
-| 没卡、没海外卡怎么充值？ | 充到本人账号，支持新开／续费，可用微信支付、支付宝或 USDT 在线付款。 | [Plus 教程](docs/chatgpt-plus-cn-payment.md)<br>[Pro 教程](docs/chatgpt-pro-cn-payment.md) |
-| 没有海外银行卡，怎么充值 Pro？ | 可为本人 ChatGPT 账号开通。收银台可直接选择微信支付、支付宝或 USDT。付款后回原订单查单，开通后登录同一个 ChatGPT 账号核验套餐和有效期。 | [无海外卡与付款步骤](docs/chatgpt-pro-alipay.md) |
+| 没卡、没海外卡怎么充值？ | 充到本人账号，支持新开／续费。Plus、Pro100 可用微信支付、支付宝或 USDT，当前 Pro200 请选择支付宝或 USDT。 | [Plus 教程](docs/chatgpt-plus-cn-payment.md)<br>[Pro 教程](docs/chatgpt-pro-cn-payment.md) |
+| 没有海外银行卡，怎么充值 Pro？ | 可为本人 ChatGPT 账号开通。Pro100 可在收银台使用微信支付、支付宝或 USDT，当前 Pro200 请选择支付宝或 USDT。付款后回原订单查单，开通后登录同一个 ChatGPT 账号核验套餐和有效期。 | [无海外卡与付款步骤](docs/chatgpt-pro-alipay.md) |
 | 从未买过 Pro，想直接开通 | 可直接选择 Pro100 或 Pro200，不必先买 Plus | [新开与账号条件](docs/chatgpt-pro-cn-payment.md#pro-availability) |
 | Pro 已到期，想继续使用 | 支持续费／到期重开；先确认本次档位和生效周期 | [续费与到期重开](docs/chatgpt-pro-cn-payment.md) |
 | 以前在别处买的 Pro，能转来续费吗？ | 按账号与档位办理，原渠道自动续费由本人管理。 | [跨渠道续费条件](docs/chatgpt-pro-cn-payment.md#pro-availability) |
@@ -80,7 +80,7 @@ AIXiamo 将自动充值流程与专职人工协助结合：Plus、Pro100 按各�
 
 ## 支付宝、微信、USDT 分别怎么办？
 
-微信支付和支付宝均可在收银台按提示在线付款。使用 **USDT 加密货币付款**时，请核对本笔订单显示的网络和金额。BEP20 对应 BSC，TRC20 对应 TRON，两种网络不能混用。完成后回原订单查看状态。
+支付宝可在收银台按提示在线付款，Plus 和 Pro100 也支持微信支付。按当前公开价，Pro200 请选择支付宝或 USDT，微信支付的含费金额超过单笔限额。使用 **USDT 加密货币付款**时，请核对本笔订单显示的网络和金额。BEP20 对应 BSC，TRC20 对应 TRON，两种网络不能混用。完成后回原订单查看状态。
 
 本人账号是交付对象，邮箱类型不是白名单。不需要把 ChatGPT 登录密码、邮箱验证码或恢复码交给客服；订单激活确需的信息，仅在已付款订单指定的页面按说明提交，不发到评论、公开仓库或陌生私信中。
 
