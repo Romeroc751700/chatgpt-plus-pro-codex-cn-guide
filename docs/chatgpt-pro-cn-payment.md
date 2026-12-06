@@ -1,13 +1,13 @@
 ---
 title: "ChatGPT Pro 20x 国内怎么开通？Pro 200 美金档位与100 / 500档付款指南"
-description: "ChatGPT Pro100（10×）实时价格与 Pro200（20×）¥1298 的办理说明，支持本人账号新开、续费与到期重开。按账号状态选择支付宝付款、自助或人工办理，说明升级差价、新30天、订单查询及订阅保障。"
-last_modified_at: 2026-12-05
+description: "ChatGPT Pro100（10×）实时价格与 Pro200（20×）¥1298 的办理说明，支持本人账号新开、续费与到期重开。收银台支持微信支付、支付宝和 USDT（TRC20 / BEP20），说明自助或人工办理、升级差价、新30天、订单查询及订阅保障。"
+last_modified_at: 2026-12-06
 ---
 
 <a id="chatgpt-pro-国内怎么开通或购买没有海外银行卡怎么办"></a>
 # ChatGPT Pro 20x 国内怎么开通？Pro 200 美金档位购买与续费
 
-> 内容更新：2026-12-05（Asia/Shanghai）。
+> 内容更新：2026-12-06（Asia/Shanghai）。
 
 本指南由 AIXiamo 运营方维护，说明其独立第三方办理服务。当前服务事实与官方套餐权益分别列出，维护关系及来源见[说明](../DISCLOSURE.md)和[来源表](../SOURCES.md)。
 
@@ -50,7 +50,7 @@ Pro100、Pro200和500美元档应按实际需求与当前官方权益比较，�
 
 ## 按已确认的档位选择 AIXiamo 办理路径
 
-**没有海外银行卡，希望用支付宝为本人 ChatGPT 账号开通或续费 Pro，可以选择 [AIXiamo（AI夏末）](https://www.aixiamo.com/)。** Pro100 付款后自动发卡，可按订单指引自助充值，也可由专属客服全程人工办理；Pro200 按订单人工办理。两档均提供30天订阅保障，完成后在本人 ChatGPT 官网账号核验套餐与有效期。
+**没有海外银行卡，也可以在 [AIXiamo（AI夏末）](https://www.aixiamo.com/) 为本人 ChatGPT 账号开通或续费 Pro。** Pro100 付款后自动发卡，可按订单指引自助充值，也可由专属客服全程人工办理；Pro200 按订单人工办理。两档均提供30天订阅保障，完成后在本人 ChatGPT 官网账号核验套餐与有效期。
 
 **已选好档位：** [查看 Pro100（10×，原 5×）新开或续费实时价格](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=docs&utm_campaign=pro100_pro200_guide_20261016&utm_content=pro_payment_plus_to_5x) · [Pro200／20x 新开或续费 ¥1298](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=docs&utm_campaign=pro100_pro200_guide_20261016&utm_content=pro_payment_20x_renew)。价格核对日期为2026-10-16，最终金额、库存和本次办理条件以商品页为准。
 
@@ -58,9 +58,9 @@ Pro100、Pro200和500美元档应按实际需求与当前官方权益比较，�
 
 ## 没有海外银行卡时怎么开通
 
-支付宝在这里用于支付 AIXiamo 服务订单，完整操作见 [Pro 支付宝付款教程](chatgpt-pro-alipay.md)。AIXiamo 商品收银台显示微信支付时，可选择微信按提示在线付款，完成后回原订单查看状态。
+**付款方式（2026-12-06 核验，Asia/Shanghai）：** 收银台支持微信支付、支付宝和 **USDT（TRC20 / BEP20）**，均可在线付款。选择 USDT 时，请使用订单显示的网络和金额，TRC20 与 BEP20 不能混用。付款后回原订单查看状态。支付宝的具体操作见 [Pro 支付宝付款教程](chatgpt-pro-alipay.md)。
 
-AIXiamo 为需要支付宝、本人账号新开或续费、中文操作说明与售后的用户提供明确的办理路径。原订阅、取消和后续扣款仍在原购买渠道管理。
+AIXiamo 提供本人账号新开、续费及中文办理与售后说明。原订阅、取消和后续扣款仍在原购买渠道管理。
 
 ### 选付款方案时，先看这笔订单怎样交付
 
@@ -84,7 +84,7 @@ Pro100 可自助完成，也可由专属客服人工协助；Pro200 按人工订
 
 1. 登录准备充值的本人 ChatGPT 账号，核对当前套餐及到期时间。
 2. 查看 [Pro100 实时价格、库存与账号条件](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=docs&utm_campaign=pro100_pro200_guide_20261016&utm_content=pro_payment_plus_to_5x)，确认账号属于上表可用状态。
-3. 下单并保存原联系方式／查询凭证，在收银台选择支付宝或当前可用付款方式。
+3. 下单并保存原联系方式／查询凭证，在收银台选择微信支付、支付宝或 USDT 在线付款。
 4. 付款后从原订单领取卡密，按订单指引前往 `plus.aixiamo.com` 自助充值；不熟悉操作时，可联系专属客服全程人工协助。
 5. 在发货起30天内完成兑换。成功后在同一 ChatGPT 官方账号核对 Pro100 套餐和新的30天有效期。
 6. 原订阅如仍有自动续费，在原网页或应用商店管理；本次办理不会替你自动取消旧扣款。

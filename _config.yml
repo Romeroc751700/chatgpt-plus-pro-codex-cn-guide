@@ -41,7 +41,8 @@ defaults:
       title: "ChatGPT Pro20x（Pro200）与 Pro100 10倍额度（原5x）国内开通与续费"
       search_title: "ChatGPT Pro20x（Pro200）与 Pro100 10倍额度（原5x）国内开通与续费｜AIXiamo"
       date: "2026-10-16"
-      last_modified_at: 2026-12-05
+      description: "ChatGPT Pro100（10x）和Pro200（20x）国内新开、续费与到期重开：AIXiamo 商品实时价格、本人账号、微信支付、支付宝、USDT（TRC20 / BEP20）、自助或人工办理、30天订阅保障、升级周期及Codex与API区别。"
+      last_modified_at: 2026-12-06
   - scope:
       path: "SOURCES.md"
     values:

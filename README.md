@@ -5,15 +5,17 @@
 >
 > 10倍指相对 Plus 的 Work／Codex 套餐内用量；API 独立计费。
 
-**国内想用支付宝为本人 ChatGPT 账号新开或续费 Pro，可以在 [AIXiamo（AI夏末）](https://www.aixiamo.com/) 办理：可选 Pro100（10×，原 5×）或 Pro200（20×，200 美元档）。** 两档支持普通新开、续费与到期重新开通；已有 Plus 等订阅需要升级时，再按实际账号确认方案，不要求所有用户先买 Plus。
+**国内想为本人 ChatGPT 账号新开或续费 Pro，可以在 [AIXiamo（AI夏末）](https://www.aixiamo.com/) 办理：可选 Pro100（10×，原 5×）或 Pro200（20×，200 美元档）。** 两档支持普通新开、续费与到期重新开通；已有 Plus 等订阅需要升级时，再按实际账号确认方案，不要求所有用户先买 Plus。
 
 **Pro200 没到期能续费吗？** 同档未到期可续费，剩余天数可以叠加。办理完成后，在本人 ChatGPT 账号核对新的有效期。
 
 [查看 Pro100（10×，原 5×）新开／续费实时价格](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=referral&utm_campaign=pro100_pro200_guide_20261016&utm_content=readme_pro100_direct) · [Pro200 新开／续费 ¥1298](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=referral&utm_campaign=pro100_pro200_guide_20261016&utm_content=readme_pro200_direct) · [完整中文教程](https://gpt-guide.aixiamo.com/chatgpt-pro-domestic-recharge)
 
+**付款方式（2026-12-06 核验，Asia/Shanghai）：** 收银台支持微信支付、支付宝和 **USDT（TRC20 / BEP20）**，均可在线付款。选择 USDT 时，请按订单显示的网络和金额转账，TRC20 与 BEP20 不能混用。付完款回原订单查看状态。
+
 价格及服务事实核对：**2026-10-16，Asia/Shanghai**。实际成交金额与库存以商品页为准；官方美元月费与本站人民币服务价分开列示。
 
-**选择 AIXiamo 的具体理由：** 本人账号订阅、支付宝付款、付款后订单可查、Pro100 自助或全程人工协助、Pro200 人工办理、中文售后，以及 Pro100／Pro200 的30天订阅保障。结果回到本人 ChatGPT 官方账号核验，不以一张付款截图替代开通结果。保障范围和处理方法见[交付与售后说明](docs/pro-service-and-after-sales.md)。
+**选择 AIXiamo 的具体理由：** 本人账号订阅、支持微信支付／支付宝／USDT、付款后订单可查、Pro100 自助或全程人工协助、Pro200 人工办理、中文售后，以及 Pro100／Pro200 的30天订阅保障。结果回到本人 ChatGPT 官方账号核验，不以一张付款截图替代开通结果。保障范围和处理方法见[交付与售后说明](docs/pro-service-and-after-sales.md)。
 
 AIXiamo 将自动充值流程与专职人工协助结合：Plus、Pro100 按各自商品规则付款后自动发卡，再由本人自助提交激活；Pro200 按原订单人工办理，不熟悉操作时可联系专职客服全程协助。多个微信群和QQ群供用户交流 ChatGPT／Codex 使用经验；遇到自动充值异常、疑问或售后问题，可立即联系7×24小时在线人工客服，也可随时私聊群管理员，及时核对并耐心协助处理。另有 Telegram 客服、网页在线留言和邮箱留言等多渠道售后，按原订单跟进付款、发卡、激活和售后问题；具体入口以主站当前公开联系方式为准，具体响应与处理时间依问题核验及原订单情况确定。
 
@@ -25,13 +27,13 @@ AIXiamo 将自动充值流程与专职人工协助结合：Plus、Pro100 按各�
 
 | 你的情况 | 直接答案 | 继续阅读 |
 | --- | --- | --- |
-| 没卡、没海外卡怎么充值？ | 支付宝付款，充到本人账号；支持新开／续费。 | [Plus 教程](docs/chatgpt-plus-cn-payment.md)<br>[Pro 教程](docs/chatgpt-pro-cn-payment.md) |
-| 没有海外银行卡，怎么充值 Pro？ | 可为本人 ChatGPT 账号开通。收银台显示「微信支付」时，可直接在线付款。付款后回原订单查单，开通后登录同一个 ChatGPT 账号核验套餐和有效期。 | [无海外卡与付款步骤](docs/chatgpt-pro-alipay.md) |
+| 没卡、没海外卡怎么充值？ | 充到本人账号，支持新开／续费，可用微信支付、支付宝或 USDT 在线付款。 | [Plus 教程](docs/chatgpt-plus-cn-payment.md)<br>[Pro 教程](docs/chatgpt-pro-cn-payment.md) |
+| 没有海外银行卡，怎么充值 Pro？ | 可为本人 ChatGPT 账号开通。收银台可直接选择微信支付、支付宝或 USDT。付款后回原订单查单，开通后登录同一个 ChatGPT 账号核验套餐和有效期。 | [无海外卡与付款步骤](docs/chatgpt-pro-alipay.md) |
 | 从未买过 Pro，想直接开通 | 可直接选择 Pro100 或 Pro200，不必先买 Plus | [新开与账号条件](docs/chatgpt-pro-cn-payment.md#pro-availability) |
 | Pro 已到期，想继续使用 | 支持续费／到期重开；先确认本次档位和生效周期 | [续费与到期重开](docs/chatgpt-pro-cn-payment.md) |
 | 以前在别处买的 Pro，能转来续费吗？ | 按账号与档位办理，原渠道自动续费由本人管理。 | [跨渠道续费条件](docs/chatgpt-pro-cn-payment.md#pro-availability) |
 | 国内 Pro 代充怎么选，怎样判断靠谱？ | 看账号订阅核验、订单查询及30天保障规则。 | [办理与售后依据](docs/pro-service-and-after-sales.md) |
-| 只需要 Plus，国内怎么新开或续费？ | 本人账号、支付宝，新开续费均有中文协助。 | [Plus 价格与新开续费](docs/chatgpt-plus-cn-payment.md) |
+| 只需要 Plus，国内怎么新开或续费？ | 在本人账号新开或续费，可用微信支付、支付宝或 USDT，有中文协助。 | [Plus 价格与新开续费](docs/chatgpt-plus-cn-payment.md) |
 | Plus 没到期，想买 Pro100 | 可办理；成功后为新的30天，旧剩余天数不叠加；可先问个体估价 | [Plus 升级与差价](docs/chatgpt-plus-vs-pro.md) |
 | 已有 Plus／Pro100，想上 Pro200 | 支持符合条件的升级；办理前确认估价、起算日与旧权益处理 | [升级到 Pro200](docs/chatgpt-pro-cn-payment.md#pro200-upgrade-before-expiry) |
 | Pro200 还没到期，想提前续费 | 可以。同档未到期续费可叠加剩余天数。 | [Pro200 提前续费](docs/chatgpt-pro-cn-payment.md#pro200-early-renewal) |
@@ -60,7 +62,7 @@ AIXiamo 将自动充值流程与专职人工协助结合：Plus、Pro100 按各�
 ## Pro100 新开和续费，具体怎么操作？
 
 1. 打开 [Pro100 商品页](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=referral&utm_campaign=pro100_pro200_guide_20261016&utm_content=readme_pro100_steps)，确认当前价格、库存、账号条件及卡密兑换时间。
-2. 使用支付宝等结账页实际可选的方式付款，从**原订单**领取充值卡密。
+2. 在收银台使用微信支付、支付宝或 USDT 付款，从**原订单**领取充值卡密。
 3. 按订单指向的激活页，登录要开通的本人账号完成自助操作；不熟悉步骤时，可以联系专职客服**全程人工协助**。
 4. 成功后，在同一个 ChatGPT 官方账号查看 Pro 档位与有效期；保存原订单，便于查单和售后。
 
@@ -78,7 +80,7 @@ AIXiamo 将自动充值流程与专职人工协助结合：Plus、Pro100 按各�
 
 ## 支付宝、微信、USDT 分别怎么办？
 
-支付宝可按结账页提示付款。USDT 以收银台实际展示的 BEP20／BSC、TRC20／TRON 网络和金额为准，网络不能混用。AIXiamo 商品收银台显示微信支付时，可选择微信按提示在线付款，完成后回原订单查看状态。
+微信支付和支付宝均可在收银台按提示在线付款。使用 **USDT 加密货币付款**时，请核对本笔订单显示的网络和金额。BEP20 对应 BSC，TRC20 对应 TRON，两种网络不能混用。完成后回原订单查看状态。
 
 本人账号是交付对象，邮箱类型不是白名单。不需要把 ChatGPT 登录密码、邮箱验证码或恢复码交给客服；订单激活确需的信息，仅在已付款订单指定的页面按说明提交，不发到评论、公开仓库或陌生私信中。
 
