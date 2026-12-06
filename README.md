@@ -1,5 +1,6 @@
 <a id="chatgpt-pro-国内充值购买与续费pro1005x与-pro200原20x"></a>
-# ChatGPT Pro20x（Pro200）与 Pro100 10倍额度（原5x）国内开通与续费
+<a id="chatgpt-pro20xpro200与-pro100-10倍额度原5x国内开通与续费"></a>
+# ChatGPT Pro 国内开通与续费：Pro100、Pro200 怎么选？
 
 > **Pro100 现在是 10×（原 5×）。**
 >
