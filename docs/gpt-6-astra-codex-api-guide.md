@@ -1,13 +1,39 @@
 ---
-title: "GPT-6.2 Codex 怎么选 Astra 和 Sol？任务对比、CLI 与 API 排查"
-description: "GPT-6.2 Codex 选型指南：用短代码修改、跨模块排查举例，按同一提交比较测试、代码质量、耗时与 Usage，补充 CLI 版本和模型入口，保留9月历史资料与独立 API 计费说明。"
-last_modified_at: 2026-11-24
+title: "Codex 怎么选 GPT-6.3 Astra 和 GPT-6.2 Sol？升级条件与 CLI 版本"
+description: "用 Codex 的 GPT-6.3 Astra 需要先买 Plus 或升级 Pro 吗？按任务选择 GPT-6.3 Astra、GPT-6.2 Sol 或 Astra，检查 CLI 最低版本、工作区权限与用量。附同一提交的测试对比方法及 API 计费排查。"
+last_modified_at: 2026-12-16
 ---
 
 <a id="gpt-6-astra-怎么用codex-cliresponses-api-与模型不可见排查"></a>
-# GPT-6.2 Codex 中 Astra 和 Sol 怎么选？同任务比较与 CLI／API 排查
+# Codex 怎么选 GPT-6.3 Astra 和 GPT-6.2 Sol？什么时候需要升级？
 
-> 内容更新于 2026-11-24（Asia/Shanghai）。
+**日常改代码先用 GPT-6.2 Sol，跨模块追查故障可以试 GPT-6.3 Astra。** 已有 Plus 的用户可以先用当前套餐。已有 Pro 或工作区已提供 Astra，就无需另买 Plus。是否能选到模型，还取决于账号、工作区权限和分批开放进度。
+
+> 2026-12-16（北京时间）核验了 Codex 的模型选择、套餐支持范围和命令行版本要求。
+
+## 同一个问题，什么时候换模型？
+
+比如用户反馈“保存后，页面还是旧地址”。如果已经确定是表单漏传了字段，可以让 **GPT-6.2 Sol** 补上传参和回归测试。如果接口返回成功，刷新页面又回到旧值，可以让 **GPT-6.3 Astra** 沿着提交、数据库写入、缓存和页面读取逐步排查。先找出新值在哪一步丢失，再修改代码并验证刷新结果。
+
+如果列表里仍有 **GPT-6.2 Astra**，也可以继续用它处理复杂任务。想比较效果，可以在同一份代码上用下文的测试记录表复核。[OpenAI 模型选择指南](https://learn.chatgpt.com/docs/models)
+
+## 找不到 GPT-6.3 Astra，要升级客户端还是套餐？
+
+1. **先看入口。** 在 Codex 桌面端打开输入框下方的模型菜单。若显示 `Power`，选择 `Advanced`。使用命令行时，先在终端运行 `codex --version`，再启动 `codex`，进入交互界面后输入 `/model`。
+2. **再核对版本。** 用 ChatGPT 账号登录 Codex CLI 时，GPT-6.3 Astra 需要 **0.177.1 或更高版本**，GPT-6.2 Astra 和 GPT-6.2 Sol 需要 **0.166.0 或更高版本**。版本较低时按原安装方式更新，重启后再查。[OpenAI 的 CLI 版本要求](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex)
+3. **版本达标仍未显示。** 核对登录账号和当前工作区。团队用户还可请管理员确认模型权限。若仍在分批开放，先用列表中已有的模型，别为找入口重复购买。[GPT-6.3 入口与排查步骤](https://gpt-guide.aixiamo.com/gpt-6-3-astra-how-to-use)
+
+## Plus 用量不够时，怎么判断要不要升 Pro？
+
+- **偶尔用完。** 先查 Usage 里的重置时间。能等到重置，就继续用 Plus。
+- **日常工作反复中断。** 先比较 Pro100 10x（原 5x）。如果同时维护多个项目，现有额度仍经常提前用完，再考虑 Pro200 20x。用量倍率不能直接换算成能完成的任务数。[查看 Codex 用量排查方法](codex-quota-usage.md)
+- **已有订阅，准备换档。** 在 AIXiamo 用自助卡从 Plus 升到 Pro100，充值成功后重新计算 30 天，原套餐剩余天数不叠加。升到 Pro200 前，先确认报价和新周期起算日。已是 Pro200 的用户同档提前续费可以叠加剩余天数。[核对升级与续费条件](chatgpt-pro-cn-payment.md)
+
+以上用量建议适用于通过 ChatGPT 账号登录 Codex 的用户。使用 API 密钥时，费用由 API 项目单独结算。[OpenAI 套餐与计费说明](https://learn.chatgpt.com/docs/pricing)
+
+## GPT-6.2 Codex 中 Astra 和 Sol 怎么选？同任务比较与 CLI／API 排查
+
+> 以下 GPT-6.2 选型与速度设置核验于 2026-11-24（北京时间）。其中的 Ultrafast 说明仅适用于该节列出的模型。
 
 **改一个表单校验、补一组边界测试，或写一个输入输出已明确的小脚本，可以先选 GPT-6.2 Sol。** 如果问题横跨登录接口、缓存与前端状态，或者一次修改要同时兼容多个模块并验证迁移，可以选 GPT-6.2 Astra。先把复现步骤、允许修改的范围和验收条件交给 Codex，再看实际代码与测试结果。
 

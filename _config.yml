@@ -42,7 +42,7 @@ defaults:
       search_title: "ChatGPT Pro 国内开通与续费：Pro100、Pro200 怎么选？｜AIXiamo"
       date: "2026-10-16"
       description: "ChatGPT Pro100（10x）和Pro200（20x）国内新开、续费与到期重开：AIXiamo 商品实时价格、本人账号，收银台可用支付宝与 USDT（TRC20 / BEP20），Pro100 也支持微信支付，含自助或人工办理、30天订阅保障、升级周期及Codex与API区别。"
-      last_modified_at: 2026-12-06
+      last_modified_at: 2026-12-16
   - scope:
       path: "SOURCES.md"
     values:

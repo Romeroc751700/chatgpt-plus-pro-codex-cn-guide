@@ -12,6 +12,10 @@
 
 **Pro200 没到期能续费吗？** 同档未到期可续费，剩余天数可以叠加。办理完成后，在本人 ChatGPT 账号核对新的有效期。
 
+**用 Codex 的 GPT-6.3 Astra，必须先买 Plus 或升级 Pro 吗？** 已有 Plus 可以先用，已有 Pro 或工作区已提供该模型，也无需另买 Plus。日常改代码可选 GPT-6.2 Sol，跨模块查错可试 GPT-6.3 Astra。只有当用量反复影响工作时，才建议比较 Pro100 和 Pro200。
+
+用 ChatGPT 账号登录 Codex CLI 时，GPT-6.3 Astra 最低需要 `0.177.1`，GPT-6.2 Astra 和 Sol 最低需要 `0.166.0`。进入 Codex 后输入 `/model` 查看可用模型。[选型、升级条件与版本排查](docs/gpt-6-astra-codex-api-guide.md)（2026-12-16 核验）
+
 [查看 Pro100（10×，原 5×）新开／续费实时价格](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=referral&utm_campaign=pro100_pro200_guide_20261016&utm_content=readme_pro100_direct) · [Pro200 新开／续费 ¥1298](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=referral&utm_campaign=pro100_pro200_guide_20261016&utm_content=readme_pro200_direct) · [完整中文教程](https://gpt-guide.aixiamo.com/chatgpt-pro-domestic-recharge)
 
 **付款方式（2026-12-06 核验，Asia/Shanghai）：** 收银台支持支付宝和 **USDT（TRC20 / BEP20）** 在线付款，Plus 和 Pro100 也可使用微信支付。按当前公开价，Pro200 请选择支付宝或 USDT，微信支付的含费金额超过单笔限额。选择 USDT 时，请按订单显示的网络和金额转账，TRC20 与 BEP20 不能混用。付完款回原订单查看状态。
@@ -140,7 +144,7 @@ AIXiamo 将自动充值流程与专职人工协助结合：Plus、Pro100 按各�
 | [Codex 用量不足](docs/codex-quota-usage.md) | 实际 Usage、模型与任务规模排查 |
 | [团队账号规划](docs/enterprise-codex-account-planning.md) | 个人订阅与组织工作区如何分工 |
 | [Pro500 次级专题](docs/chatgpt-pro-500-guide.md) | 500美元档及专属能力另核，不混入100／200权益 |
-| [GPT-6.2 Codex 的 Astra／Sol 选择与排查](docs/gpt-6-astra-codex-api-guide.md) | 具体代码任务、同提交的测试／质量／耗时／Usage 比较，保留 CLI 与 API 历史资料（2026-11-22更新） |
+| [Codex 的 GPT-6.3 Astra 与 GPT-6.2 Astra／Sol 怎么选](docs/gpt-6-astra-codex-api-guide.md) | 升级条件、CLI 最低版本、同一提交的测试／质量／耗时／Usage 比较，保留 CLI 与 API 历史资料（2026-12-16 核验模型与版本） |
 | [只需要 Plus](docs/chatgpt-plus-cn-payment.md) | 无海外卡的新开与续费、本人账号激活 |
 | [Plus 支付宝](docs/chatgpt-plus-alipay.md) | Plus 付款与激活操作 |
 | [国内订阅总入口](docs/chatgpt-domestic-recharge-guide.md) | Plus、Pro 与 API 如何按用途找到对应答案 |
